@@ -13,7 +13,9 @@
 
 ## 📚 Estructura del Repositorio
 
-El contenido se irá organizando de forma progresiva según los temas y módulos abordados en el curso (por definir conforme avance el temario).
+El contenido se irá organizando de forma progresiva según los temas y módulos abordados en el curso:
+
+- **`00_proyectos_y_testeos/`**: Pruebas rápidas de código y proyectos personales
 
 ---
 
