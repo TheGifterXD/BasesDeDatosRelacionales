@@ -1,0 +1,11 @@
+-- ========================================================
+-- REGISTRO DE FINALIZACIÓN: CONSTRUYE UN BOILERPLATE
+-- ========================================================
+-- Taller:     Learn Bash by Building a Boilerplate (170 lecciones)
+-- Plataforma: freeCodeCamp / CodeRoad (GitHub Codespaces)
+-- Fecha:      2026-12-21
+-- Estado:     COMPLETADO (sincronizado en freeCodeCamp)
+--
+-- Evidencias adjuntas:
+-- - image_1b63da.png  (CodeRoad: "Tutorial Complete!" / paso final `exit`)
+-- - image_1b63f5.png  (freeCodeCamp: "Construye un Boilerplate" verificado)
